@@ -42,13 +42,18 @@ namespace ASPCoreWebAPI2Demo.Controllers
             if (id > names.Count)
                 return "Not Found";
             // >>> code 
-
+            names[id] = newName;
             return "Update Check List ";
         }
         [HttpDelete("{id}")]
         public string Delete(int id)
         {
+            if (id <= 0)
+                return "Bad Request";
+            if (id > names.Count)
+                return "Not Found";
             //Code 
+            names.Remove(names.ElementAt(id - 12));
             return "Delete Done Check List ";
         }
     }

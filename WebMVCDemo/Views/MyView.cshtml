@@ -1,0 +1,24 @@
+﻿<h1> Welcome in MVC Razor View </h1>
+<p style="color:blue;">
+    This is my first MVC Razor View
+</p>
+
+<h1> Razor Syntax Eng</h1>
+@{
+    int x = 100;
+    int Number1 = 200;
+    int Number2 = 300;
+    string name = "RazorSyntax";
+}
+
+@for (int i = 0; i < 10; i++)
+{
+    <p> Welcome in MVC # @i</p>
+}
+<h3> @x </h3>
+
+<h5>  Expression : @Number1 + @Number2 = @(Number1 + Number2) </h5> 
+<h1> @name@@gmail.com </h1>
+<script>
+    window.alert("Welcome in MVC Razor View");
+</script>
