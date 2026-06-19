@@ -1,6 +1,6 @@
-@ASPCoreWebAPI2Demo_HostAddress = http://localhost:5137
+@ASPCoreWebAPI2Demo_HostAddress = https://localhost:7080
 
-GET {{ASPCoreWebAPI2Demo_HostAddress}}/weatherforecast/
+GET {{ASPCoreWebAPI2Demo_HostAddress}}/api/Demos/
 Accept: application/json
 
 ###

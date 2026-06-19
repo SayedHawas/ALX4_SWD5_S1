@@ -15,6 +15,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LINQDemos", "LINQDemos\LINQ
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ASPCoreWebAPI2Demo", "ASPCoreWebAPI2Demo\ASPCoreWebAPI2Demo.csproj", "{32D097D9-6086-4D7E-B64C-75A2E797D667}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebMVCDemo", "WebMVCDemo\WebMVCDemo.csproj", "{E166BAE0-AD96-42F2-9588-D54B76D104E3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -45,6 +47,10 @@ Global
 		{32D097D9-6086-4D7E-B64C-75A2E797D667}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{32D097D9-6086-4D7E-B64C-75A2E797D667}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{32D097D9-6086-4D7E-B64C-75A2E797D667}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E166BAE0-AD96-42F2-9588-D54B76D104E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E166BAE0-AD96-42F2-9588-D54B76D104E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E166BAE0-AD96-42F2-9588-D54B76D104E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E166BAE0-AD96-42F2-9588-D54B76D104E3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
